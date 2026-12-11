@@ -2,6 +2,8 @@
 
 Information Systems student at UT Arlington (graduating Dec 2027). I work on backend systems and machine learning, and every project here ships with the tests, benchmarks or held-out results behind its claims. Looking for **Summer 2027 software engineering and data science internships**.
 
+**Portfolio:** [fahranalam04-cmd.github.io](https://fahranalam04-cmd.github.io)
+
 **Systems and backend**
 
 | Project | What it is | |
@@ -21,4 +23,4 @@ Information Systems student at UT Arlington (graduating Dec 2027). I work on bac
 | [Uplift Lab](https://github.com/fahranalam04-cmd/uplift-lab) | A/B testing and uplift modeling on a 13.98M-user randomized trial: SRM, CUPED, AIPW, sequential tests. | |
 | [NYC demand forecast](https://github.com/fahranalam04-cmd/nyc-demand-forecast) | dbt, DuckDB and Dagster pipeline; a global LightGBM cuts WAPE 28% against seasonal naive. | |
 
-[LinkedIn](https://www.linkedin.com/in/fahran-alam/)
+[Portfolio](https://fahranalam04-cmd.github.io) · [LinkedIn](https://www.linkedin.com/in/fahran-alam/)
