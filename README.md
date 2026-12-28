@@ -17,7 +17,7 @@ Information Systems student at UT Arlington (graduating Dec 2027). I work on bac
 
 | Project | What it is | |
 | --- | --- | --- |
-| [VALORANT win predictor](https://github.com/fahranalam04-cmd/valorant-winrate-predictor) | Win probability at the loading screen from crawled match history, with a live FastAPI and WebSocket dashboard. | [demo](https://fahranalam04-cmd.github.io/valorant-winrate-predictor/) |
+| [VALORANT win predictor](https://github.com/fahranalam04-cmd/valorant-winrate-predictor) | Predicts who wins, at the loading screen and round by round: 82% right after 18 rounds on recorded matches it never trained on. Live FastAPI and WebSocket dashboard. | [demo](https://fahranalam04-cmd.github.io/valorant-winrate-predictor/) |
 | [QueryPilot](https://github.com/fahranalam04-cmd/querypilot) | Text-to-SQL agent (LangGraph, MCP, FastAPI) with layered SQL guardrails, red-teamed against prompt injection. | |
 | [FinRAG](https://github.com/fahranalam04-cmd/finrag-eval) | Hybrid retrieval over 57.6K financial passages; nDCG@10 from 0.250 to 0.421 on 648 held-out queries. | |
 | [Uplift Lab](https://github.com/fahranalam04-cmd/uplift-lab) | A/B testing and uplift modeling on a 13.98M-user randomized trial: SRM, CUPED, AIPW, sequential tests. | |
